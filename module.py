@@ -9,5 +9,9 @@ def clamp(x, lo, hi):
     return x
 
 
+def clamp_percent(x):
+    return clamp(x, 0, 100)
+
+
 def format_price(x):
     return f"${clamp(x, 0, 100):.2f}"
