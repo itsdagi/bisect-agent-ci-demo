@@ -1,3 +1,6 @@
+"""Pricing helpers."""
+
+
 def clamp(x, lo, hi):
     if x < lo:
         return lo
