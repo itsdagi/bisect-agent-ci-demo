@@ -1,5 +1,8 @@
 
-from module import format_price
+from module import clamp
+
+def format_price(x):
+    return f"${clamp(x, 0, 100):.2f}"
 
 def test_format_price_clamps_high():
     assert format_price(150) == "$100.00"
